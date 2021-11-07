@@ -10,4 +10,7 @@ dependencies {
 }
 ````
 
+## EventManager
+## PacketManager
 ## PlayerManager
+## ServiceManager
