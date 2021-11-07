@@ -1,5 +1,4 @@
 ## Get started
-## Gradle
 ````gradle
 repositories {
     mavenCentral()
