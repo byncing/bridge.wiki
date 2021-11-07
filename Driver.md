@@ -13,6 +13,7 @@ dependencies {
 ## EventManager
 ### Register Listener
 
+#### How to create a listener class
 ````java
 public class BridgeListener implements IBridgeListener {
 
@@ -24,8 +25,28 @@ public class BridgeListener implements IBridgeListener {
 }
 ````
 
+#### How to create an event classe yourself
+````java
+public class BridgeEvent implements IEvent {
+
+    private final IBridgeService service;
+
+    public BridgeEvent(IBridgeService service) {
+        this.service = service;
+    }
+
+    public IBridgeService getService() {
+        return service;
+    }
+}
+````
+#### How to register a listener class
 ````java
 BridgeDriver.getInstance().getEventManager().register(new BridgeListener());
+````
+### How to call an event
+````java
+BridgeDriver.getInstance().getEventManager().call(new BridgeEvent(service));
 ````
 
 ### Call Event
