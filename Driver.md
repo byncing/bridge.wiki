@@ -11,7 +11,7 @@ dependencies {
 ````
 
 ## EventManager
-- Player fetch
+### Player fetch
 ## PacketManager
 ## PlayerManager
 ## ServiceManager
