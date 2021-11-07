@@ -9,3 +9,5 @@ dependencies {
     implementation('eu.byncing:bridge-driver:1.0.0-BETA')
 }
 ````
+
+## PlayerManager
