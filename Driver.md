@@ -44,7 +44,7 @@ public class BridgeEvent implements IEvent {
 ````java
 BridgeDriver.getInstance().getEventManager().register(new BridgeListener());
 ````
-### How to call an event
+#### How to call an event
 ````java
 BridgeDriver.getInstance().getEventManager().call(new BridgeEvent(service));
 ````
