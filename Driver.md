@@ -15,7 +15,7 @@ dependencies {
 ## EventManager
 ### Custom listener
 
-#### How to create a listener class
+#### How to create a listener class.
 ````java
 public class BridgeListener implements IBridgeListener {
 
@@ -30,7 +30,7 @@ public class BridgeListener implements IBridgeListener {
 &nbsp;
 ### Custom event
 
-#### How to create an event classe yourself
+#### How to create an event classe yourself.
 ````java
 public class BridgeEvent implements IEvent {
 
@@ -48,7 +48,7 @@ public class BridgeEvent implements IEvent {
 
 ### Register Listener, Call Event
 
-#### How to register a listener class
+#### How to register a listener class.
 ````java
 BridgeDriver.getInstance().getEventManager().register(new BridgeListener());
 ````
@@ -98,6 +98,8 @@ public class TestPacket extends Packet {
 ````
 
 ### Create a Handler
+
+#### You can create a packet handler and intercept all incoming packets.
 
 ````java
 public class TestHandler implements IPacketHandler<TestPacket> {
