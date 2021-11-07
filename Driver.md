@@ -10,7 +10,8 @@ dependencies {
     implementation('eu.byncing:net-api:1.0.0-SNAPSHOT')
 }
 ````
-
+&nbsp;
+&nbsp;
 ## EventManager
 ### Custom listener
 
@@ -25,7 +26,8 @@ public class BridgeListener implements IBridgeListener {
 
 }
 ````
-
+&nbsp;
+&nbsp;
 ### Custom event
 
 #### How to create an event classe yourself
@@ -54,7 +56,8 @@ BridgeDriver.getInstance().getEventManager().register(new BridgeListener());
 ````java
 BridgeDriver.getInstance().getEventManager().call(new BridgeEvent(service));
 ````
-
+&nbsp;
+&nbsp;
 ## PacketManager
 ### Custom Packet
 ````java
@@ -116,7 +119,8 @@ public class TestHandler implements IPacketHandler<TestPacket> {
 ````java
 BridgeDriver.getInstance().getPacketManager().register(new TestHandler());
 ````
-
+&nbsp;
+&nbsp;
 ## PlayerManager
 
 ### Fetch a player
@@ -124,7 +128,7 @@ BridgeDriver.getInstance().getPacketManager().register(new TestHandler());
 ````java
 IBridgePlayer player = BridgeDriver.getInstance().getPlayerManager().getPlayer("byncing");
 ````
-
-### Fetch Player
+&nbsp;
+&nbsp;
 ## ServiceManager
 ### Fetch Service
