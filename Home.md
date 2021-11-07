@@ -2,9 +2,14 @@ Welcome to the bridge wiki!
 
 
 ### Driver
-* Get Started
-* PacketManager
-* EventManager
-* PlayerManager 
-* ServiceManager
-*****
+### Gradle
+````gradle
+repositories {
+    mavenCentral()
+    maven { url('https://byncing.eu/repository/betas/') }
+}
+
+dependencies {
+    implementation('eu.byncing:bridge-driver:1.0.0-BETA')
+}
+````
