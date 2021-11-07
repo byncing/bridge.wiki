@@ -12,6 +12,11 @@ dependencies {
 
 ## EventManager
 ### Register Listener
+
+````java
+BridgeDriver.getInstance().getEventManager().register();
+````
+
 ### Call Event
 
 ## PacketManager
