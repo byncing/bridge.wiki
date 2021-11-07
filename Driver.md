@@ -49,8 +49,6 @@ BridgeDriver.getInstance().getEventManager().register(new BridgeListener());
 BridgeDriver.getInstance().getEventManager().call(new BridgeEvent(service));
 ````
 
-### Call Event
-
 ## PacketManager
 ### Register Handler
 ## PlayerManager
