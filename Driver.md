@@ -15,6 +15,7 @@ dependencies {
 ### Call Event
 
 ## PacketManager
+### Register Handler
 ## PlayerManager
 ### Fetch Player
 ## ServiceManager
