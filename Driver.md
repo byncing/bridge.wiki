@@ -14,7 +14,18 @@ dependencies {
 ### Register Listener
 
 ````java
-BridgeDriver.getInstance().getEventManager().register();
+public class BridgeListener implements IBridgeListener {
+
+    @BridgeHandler
+    public void handle(PlayerConnectEvent event) {
+        IBridgePlayer player = event.getPlayer();
+    }
+
+}
+````
+
+````java
+BridgeDriver.getInstance().getEventManager().register(new BridgeListener());
 ````
 
 ### Call Event
