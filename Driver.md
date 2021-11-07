@@ -131,4 +131,10 @@ IBridgePlayer player = BridgeDriver.getInstance().getPlayerManager().getPlayer("
 &nbsp;
 &nbsp;
 ## ServiceManager
+
+### Fetch a service
+````java
+IBridgeService service = BridgeDriver.getInstance().getServiceManager().getService("Lobby");
+````
+
 ### Fetch Service
