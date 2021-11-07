@@ -42,6 +42,9 @@ public class BridgeEvent implements IEvent {
     }
 }
 ````
+
+### Register Listener, Call Event
+
 #### How to register a listener class
 ````java
 BridgeDriver.getInstance().getEventManager().register(new BridgeListener());
