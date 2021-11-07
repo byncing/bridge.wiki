@@ -11,7 +11,7 @@ dependencies {
 ````
 
 ## EventManager
-### Register Listener
+### Custom listener
 
 #### How to create a listener class
 ````java
@@ -24,6 +24,8 @@ public class BridgeListener implements IBridgeListener {
 
 }
 ````
+
+### Custom event
 
 #### How to create an event classe yourself
 ````java
