@@ -5,6 +5,7 @@ Welcome to the bridge wiki!
 repositories {
     mavenCentral()
     maven { url('https://byncing.eu/repository/betas/') }
+    maven { url('https://byncing.eu/repository/snapshots/') }
 }
 
 dependencies {
