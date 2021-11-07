@@ -118,6 +118,13 @@ BridgeDriver.getInstance().getPacketManager().register(new TestHandler());
 ````
 
 ## PlayerManager
+
+### Fetch a player
+#### So you can fetch bridge player.
+````java
+IBridgePlayer player = BridgeDriver.getInstance().getPlayerManager().getPlayer("byncing");
+````
+
 ### Fetch Player
 ## ServiceManager
 ### Fetch Service
