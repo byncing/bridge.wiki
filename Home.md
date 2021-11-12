@@ -59,44 +59,6 @@ BridgeDriver.getInstance().getEventManager().call(new BridgeEvent(service));
 &nbsp;
 &nbsp;
 ## PacketManager
-### Custom Packet
-````java
-public class TestPacket extends Packet {
-
-    private String name;
-    private int age;
-
-    public TestPacket() {
-        super();
-    }
-
-    public TestPacket(String name, int age) {
-        this.name = name;
-        this.age = age;
-    }
-
-    @Override
-    public void write(IPacketBuffer buffer) {
-        buffer.write("name", name);
-        buffer.write("age", age);
-    }
-
-    @Override
-    public void read(IPacketBuffer buffer) {
-        name = buffer.read("name", String.class);
-        age = buffer.read("age", Integer.class);
-    }
-
-    public String getName() {
-        return name;
-    }
-
-    public int getAge() {
-        return age;
-    }
-}
-````
-
 ### Create a Handler
 
 #### You can create a packet handler and intercept all incoming packets.
