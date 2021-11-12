@@ -64,16 +64,16 @@ BridgeDriver.getInstance().getEventManager().call(new BridgeEvent(service));
 #### You can create a packet handler and intercept all incoming packets.
 
 ````java
-public class TestHandler implements IPacketHandler<TestPacket> {
+public class TestHandler implements IPacketHandler<PacketPlayerConnect> {
     
     @Override
-    public void handle(IChannel iChannel, TestPacket packet) {
-        System.out.println("name " + packet.getName() + ", age " + packet.getAge());
+    public void handle(IChannel iChannel, PacketPlayerConnect packet) {
+        System.out.println("packet handle player connect: " + packet.getName());
     }
 
     @Override
     public Class<? extends Packet>[] getClasses() {
-        return new Class[]{TestPacket.class};
+        return new Class[]{PacketPlayerConnect.class};
     }
 }
 ````
