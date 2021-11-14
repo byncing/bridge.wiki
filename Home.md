@@ -7,7 +7,7 @@ repositories {
 }
 
 dependencies {
-    implementation('eu.byncing:bridge-driver:1.0.1-BETA')
+    implementation('eu.byncing:bridge-driver:1.0.2-BETA')
 }
 ````
 &nbsp;
