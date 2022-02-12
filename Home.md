@@ -3,7 +3,10 @@ Welcome to the bridge wiki!
 ## Get started
 ````gradle
 repositories {
-    maven { url('https://byncing.eu/repository/') }
+    maven {
+        url('http://repo.byncing.eu/snapshots')
+        allowInsecureProtocol(true)
+    }
 }
 
 dependencies {
